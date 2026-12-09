@@ -1,0 +1,6 @@
+# Ignora a pasta com os dados pesados da Olist
+dados_olist/
+
+# Ignora arquivos temporários do Python
+__pycache__/
+*.pyc
