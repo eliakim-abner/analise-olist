@@ -4,7 +4,7 @@ import kagglehub
 import pandas as pd
 
 # 1. Defina a pasta ANTES de usá-la
-pasta_destino = r"C:\Users\bruno.bertozzi\Documents\Meus Projetos\dados_olist"
+pasta_destino = r"C:\Users\bruno.bertozzi\Documents\Meus Projetos\analise-olist\dados_olist"
 
 # 2. Verifica se a pasta já existe e tem arquivos antes de baixar
 if os.path.exists(pasta_destino) and len(os.listdir(pasta_destino)) > 0:
